@@ -9,6 +9,8 @@ const ctx = canvas.getContext("2d");
 // Settings
 // =============================================================
 
+
+
 // Ball (drawn as an arrow)
 const startSpeed = 6; // speed at the start of each point
 const speedUp = 1; // speed added by each normal hit
@@ -514,7 +516,7 @@ function drawHud() {
 
   if (gameOver) {
     drawText(winnerText, middleX, middleY - 30, 50, "white");
-    drawText("Press Space to play again", middleX, middleY + 40, 50, "white");
+    drawText("Press Space to play again", middleX, middleY + 40, 50, "white", );
   } else if (!playing) {
     drawText("Press Space", middleX, middleY, 50, "white");
   }

@@ -1,12 +1,13 @@
 body {
   background-color: #222;
   color: white;
-  font-family: Arial, sans-serif;
+  font-family: medieval;
   text-align: center;
   margin: 0;
 }
 
 h1 {
+  font-family: medieval;
   margin: 10px;
 }
 
